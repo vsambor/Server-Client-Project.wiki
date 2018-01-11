@@ -2,6 +2,6 @@
 
 Please check the right side list with pages.
 
-Begin with documentation 👍 
+Little advice: begin with [documentation](https://github.com/vsambor/Server-Client-Project/wiki/Documentation) 👍 
 
 Thank you!
