@@ -2,6 +2,18 @@
 
 EACH TEAM MEMBER MUST CLONE THE PROJECT.
 
+### Commits
+The commits messages should be like this:
+[#IssueNumber] - Message
+
+good example: [#33] - Fix security problem
+
+**Some Tips:** 
+* a commit message always starts with a big letter and does NOT end in a dot [.](commits messages are like book **titles**) <br>
+* keep them as short and clear as possible (usually max 50 chars)
+* last thing: The preference for present-tense, imperative-style commit messages which comes from git itself.
+ >Describe your changes in imperative mood, e.g. "make xyzzy do frotz" instead of "[This patch] makes xyzzy do frotz" or "[I] changed xyzzy to do frotz", as if you are giving orders to the codebase to change its behavior. 
+
 ### Branching
 *Before creating a new branch, make sure you are up to date with the master branch:*
 
