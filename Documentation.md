@@ -20,8 +20,8 @@ or if you want to check it out directly, then use:
 $ git checkout -b branchName
 ```
 
-> Tip: Each branch should be made based on each feature, not page.
-> Ex: `1-Project-Structure`, where 1 is the Issue number and the rest of the text is a simple max 3 words description, each separated by a dash.
+> Tip: Each branch should be made based on each feature, not page. <br>
+> ex: `1-Project-Structure`, where 1 is the Issue number and the rest of the text is a simple max 3 words description, each separated by a dash.
 
 * When you make a branch, it is only created locally. 
 
