@@ -7,7 +7,75 @@ We will have a documentation coverage system, which basically will tell us how m
 comments are like propositions.
 When you write a block comments, the first line makes a resume of what you want to explain, then you put a break line and do the full description. 
 
-Examples of good comments: To Do
+Examples of good comments:
+
+```
+/**
+ * Mixin utility for form components.
+ * 
+ * This component does 2 things: 
+ *  1. on submit it validate before so the form it self does not have to care about validation.
+ *  2. on reset it clears the erros and then calls the reset function from the component.
+ */
+export default {
+  methods: {
+    /**
+     * Validates the form and calls submit if there is no error.
+     */
+    validateBeforeSubmit() {
+      this.$validator.validateAll().then(isValid => {
+        if (isValid && !this.errors.any()) {
+          this.submitForm();
+        }
+      });
+    },
+
+    /**
+     * Resets the form data from within the component and after clears the errors on next tick.
+     */
+    resetAndClearErrors() {
+      if (this.resetForm) {
+        this.resetForm();
+      }
+      // Executes DOM errors clearing only after vue updates it's model.  
+      this.$nextTick(() => this.errors.clear());
+    }
+  }
+}
+```
+
+Another example when you have params and returns in function.
+
+```
+/**
+ * Checks if the same alert does not exist already in the queue.
+ * 
+ * @param alert {Alert} - the alert object which should be checked.
+ * @return {Boolean} - true if alert is not in the queue yet, false otherwise.
+ */
+isAlertUnique(alert) {
+  if (!alert) {
+    return false;
+  }
+
+  // Checks if the provided alert is not the same as the one which is displayed right now on the screen.
+  if (alert.isEqualTo(this.currentAlert)) {
+    return false;
+  }
+
+  var queueSize = this.alertsQueue.length;
+  if (queueSize === 0) {
+    return true;
+  }
+
+  for (var i = 0; i < queueSize; ++i) {
+    if (alert.isEqualTo(this.alertsQueue[i])) {
+      return false;
+    }
+  }
+  return true;
+}
+```
  
 
 ## Git
