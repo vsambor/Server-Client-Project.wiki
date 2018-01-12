@@ -1,3 +1,15 @@
+## Code Documentation
+Comments are very important, specially for other team members to understand what you mean by your code.
+
+We will have a documentation coverage system, which basically will tell us how much our project is documented.
+
+> Comments should start with a big letter, and space before the `//` and should end up with a dot[.]<br>
+comments are like propositions.
+When you write a block comments, the first line makes a resume of what you want to explain, then you put a break line and do the full description. 
+
+Examples of good comments: To Do
+ 
+
 ## Git
 
 EACH TEAM MEMBER MUST CLONE THE PROJECT.
