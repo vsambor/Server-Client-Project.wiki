@@ -1,4 +1,4 @@
-> 18.01.2018
+> [#1] - 18.01.2018
 
 ## Short project requirements summary
 
