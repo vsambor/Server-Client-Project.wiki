@@ -20,8 +20,8 @@
 
 3. Roles separation views
 
-4. Accidents real-time alerts on current route + 
-Find accidents on a chooser route (ex. A - B)
+4. Accidents real-time alerts for the current route + 
+Posibility to find accidents on a choosen route (ex. A - B)
 
 
 ***
