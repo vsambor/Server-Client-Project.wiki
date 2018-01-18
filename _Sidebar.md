@@ -3,3 +3,4 @@
 [Backend](https://github.com/vsambor/Server-Client-Project/wiki/Backend)<br>
 [Frontend](https://github.com/vsambor/Server-Client-Project/wiki/Frontend)<br>
 [JWT Auth](https://github.com/vsambor/Server-Client-Project/wiki/JWT-Auth)<br>
+[Meeting Minutes]()
