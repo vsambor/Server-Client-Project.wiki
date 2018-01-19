@@ -9,4 +9,6 @@ bookmark urls:
 * http://v0-13.quasar-framework.org/
 * http://v0-13.quasar-framework.org/api/
 
+_icons:_ https://material.io/icons/
+
  
