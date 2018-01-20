@@ -11,4 +11,10 @@ bookmark urls:
 
 _icons:_ https://material.io/icons/
 
- 
+
+***
+
+
+ ### Fields Validation
+
+For this we will use **Vuelidate** library; the doc you can find it [here](https://monterail.github.io/vuelidate/#sub-basic-form)
