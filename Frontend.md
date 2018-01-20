@@ -17,4 +17,4 @@ _icons:_ https://material.io/icons/
 
  ### Fields Validation
 
-For this we will use **Vuelidate** library; the doc you can find it [here](https://monterail.github.io/vuelidate/#getting-started)
+For this we will use a model based validation library called **Vuelidate**; the doc you can find it [here](https://monterail.github.io/vuelidate/#getting-started)
