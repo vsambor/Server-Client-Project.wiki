@@ -18,3 +18,9 @@ _icons:_ https://material.io/icons/
  ### Fields Validation
 
 For this we will use a vue validation library called **VeeValidate**; the doc you can find it [here](http://vee-validate.logaretm.com/)
+
+***
+
+ ### Map
+
+- google maps with [vue library](https://github.com/xkjyeah/vue-google-maps)
