@@ -3,5 +3,6 @@
 [Backend](https://github.com/vsambor/Server-Client-Project/wiki/Backend)<br>
 [Frontend](https://github.com/vsambor/Server-Client-Project/wiki/Frontend)<br>
 [Functional Specs](https://github.com/vsambor/Server-Client-Project/wiki/Functional-Specifications)<br>
+[Semantic](https://github.com/vsambor/Server-Client-Project/wiki/Semantic)<br>
 [JWT Auth](https://github.com/vsambor/Server-Client-Project/wiki/JWT-Auth)<br>
 [Meeting Minutes](https://github.com/vsambor/Server-Client-Project/wiki/Meeting-Minutes)
