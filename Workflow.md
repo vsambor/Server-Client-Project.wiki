@@ -75,8 +75,18 @@ good example: [#33] - Fix security problem
 *Before creating a new branch, make sure you are up to date with the master branch:*
 
 ```
-$ git pull origin master
+$ git fetch 
+
+or to update all branches use:
+$ git fetch --all 
 ```
+then
+
+```
+$ git reset --hard origin/master
+```
+
+**OR simpler use the GIT GUI tool (ex: Source tree) **
 
 Don’t ever work on the master branch. Let’s refresh your memories on how to make branches:
 
