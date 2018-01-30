@@ -115,4 +115,16 @@ $ git push --set-upstream origin your-branch-name
 * The default gitk & gitgui
 
 
+## Reset
+  - to reset the stat of a branch to another branch use `git reset --hard <commit | branch>` or use your gui tool to do this.<b>
+> /!\ Pay attention reset hard will remove all your uncommitted changed, so alway do a git status before to be sure you are not losing data. (you can stash or temporary commit as WIP)
+
+## Rebase
+  - When you want to put your code on top of another code, you will use rebasing.<br>
+`rebase -i <commit | branch name>` (Note: i stands for _interactive_
+After running this command, git will open an editor (usually vim); in the top of file you will have your current commits which are above the branch you want to rebase. There are multiple options you can play with, to rename commits, you can move them (reorder) you can squash (combine) and others.
+- When you consider is ok, you can save the file (:x) and if everything is ok youur rebase will be done succesffully, otherwise if there are conflicts between your commits and the branch you are rebasing on, you will have to solve the commits and then run the command `git rebase --continue`.
+
+Note: at any moment in the rebase when you consider you don't want to continue you can do `git rebase --abort`
+If you are inside the vim and you realize you don't want to rebase, you can delete all the commits and save the file. Git will not rebase if there is no commit present.
 
