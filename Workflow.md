@@ -85,8 +85,9 @@ then
 ```
 $ git reset --hard origin/master
 ```
+> /!\ THIS WILL REMOVE ALL YOUR LOCAL UNSAVED FILES AND WILL TAKE THE STATE OF THE REMOTE BRANCH /!\
 
-**OR simpler use the GIT GUI tool (ex: Source tree) **
+**OR simpler use the GIT GUI tool (ex: Source tree)**
 
 Don’t ever work on the master branch. Let’s refresh your memories on how to make branches:
 
