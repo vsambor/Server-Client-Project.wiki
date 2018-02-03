@@ -240,7 +240,7 @@ const schema = mongoose.Schema({
  }
 ```
 
-# DATABASE AUTO POPULATE
+# DATABASE POPULATE
 
 We have a command which starts our server -> `npm run server-dev`<br>
 In oder to populate our database, we should pass some more arguments to the starting command.<br>
