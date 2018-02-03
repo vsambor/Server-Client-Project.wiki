@@ -240,6 +240,20 @@ const schema = mongoose.Schema({
  }
 ```
 
+# DATABASE AUTO POPULATE
+
+We have a command which starts our server -> `npm run server-dev`<br>
+In oder to populate our database, we should pass some more arguments to the starting command.<br>
+
+Here are all our commands up to now:<br>
+
+* `POPULATE_ACCIDENTS` . (this will run the script which parse the CSV and then place data in the database; by default it has a limit to 100 records) to modify the default limit pdo this `POPULATE_ACCIDENTS=2000`
+
+* `POPULATE_ADMIN` -> this adds an user with role ADMIN <br>
+  you can login as: email:  admin@scp.com pass: 12345
+
+* `POPULATE_USER` -> this adds an user with role USER which has already 2 vehicles inside and is active
+  you can login as: email:  user@scp.com pass: 12345
 
 
 
