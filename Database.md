@@ -256,5 +256,7 @@ Here are all our commands up to now:<br>
   you can login as: email:  user@scp.com pass: 12345
 
 
+> NOTE: nodemon (the thing which restart our server when we do a modification) will restart the server with last arguments we have provided, so pay attention to not duplicate your database records. I recommend to run once your population command (like: `npm run server-dev POPULATE_ACCIDENTS=1000 POPULATE_ADMIN POPULATE_USER`) and then stop the server and restart with your normal `npm run server-dev`
+
 
 
