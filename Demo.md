@@ -39,9 +39,9 @@ Project Structure VSC
 
 **VASILE**
 - [ ] Login with role USER and go to map [ V ]
-- [ ] Add accident [ V ]
 - [ ] Show the reduced proximity [ V ]
 - [ ] Show map toggle buttons [ V ]
+- [ ] Add accident [ V ]
 - [ ] Direction A->B [ V ]
 - [ ] Do a simulation without avoid accidents (Juan Les Pins - soccer antibes) [ V ]
 - [ ] Do a simulation with avoid accidents [ V ]
