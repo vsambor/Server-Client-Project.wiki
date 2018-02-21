@@ -38,8 +38,8 @@ Project Structure VSC
 - [ ] Comments + Voting + Accidents details [ I ]
 
 **VASILE**
-- [ ] Add accident [ V ]
 - [ ] Login with role USER and go to map [ V ]
+- [ ] Add accident [ V ]
 - [ ] Show the reduced proximity [ V ]
 - [ ] Show map toggle buttons [ V ]
 - [ ] Direction A->B [ V ]
