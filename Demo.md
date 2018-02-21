@@ -33,16 +33,16 @@ Project Structure VSC
 - [ ] Explain the stats [ I ]
 - [ ] Show the search engine (explain briefly what it does, example (`hasNbPersTues` `>0; <5`) [ I ]
 - [ ] Show Google maps page [ I ]
-- [ ] Clustering [ I ]
 - [ ] Show the total number accidents + explain the full proximity for admin [ I ]
-- [ ] Add accident [ I ]
+- [ ] Clustering [ I ]
 - [ ] Comments + Voting + Accidents details [ I ]
 
 **VASILE**
-- [ ] Login with role USER and go to map [  ]
-- [ ] Show the reduced proximity
-- [ ] Show map toggle buttons
-- [ ] Direction A->B
-- [ ] Do a simulation without avoid accidents (Juan Les Pins - soccer antibes)
-- [ ] Do a simulation with avoid accidents
+- [ ] Add accident [ V ]
+- [ ] Login with role USER and go to map [ V ]
+- [ ] Show the reduced proximity [ V ]
+- [ ] Show map toggle buttons [ V ]
+- [ ] Direction A->B [ V ]
+- [ ] Do a simulation without avoid accidents (Juan Les Pins - soccer antibes) [ V ]
+- [ ] Do a simulation with avoid accidents [ V ]
 
