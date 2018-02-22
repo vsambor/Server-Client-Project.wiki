@@ -5,11 +5,6 @@
 * Node libs usage and semantic integration
 * Dockerization
 
-## Demo Structure
-The project management organization (github, wiki, kanban, code review)
-Project Structure VSC
-
-
 ## Presentation Steps
 **PAUL**
 - [ ] Start the servers, explain what servers  we need (fuseki included) [ P ]
