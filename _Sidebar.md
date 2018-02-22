@@ -7,3 +7,4 @@
 [Semantic](https://github.com/vsambor/Server-Client-Project/wiki/Semantic)<br>
 [JWT Auth](https://github.com/vsambor/Server-Client-Project/wiki/JWT-Auth)<br>
 [Meeting Minutes](https://github.com/vsambor/Server-Client-Project/wiki/Meeting-Minutes)
+[DEMO](https://github.com/vsambor/Server-Client-Project/wiki/Demo)
